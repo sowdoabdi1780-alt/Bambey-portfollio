@@ -1,0 +1,172 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #000; /* Black background */
+    color: #fff; /* White text */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111; /* Darker header */
+}
+
+header h2 {
+    font-size: 26px;
+    color: #fff; /* White header text */
+}
+
+nav a {
+    color: #fff; /* White navigation links */
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ddd; /* Light gray on hover */
+}
+
+.nav-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+/* Sections */
+section {
+    padding: 60px 50px;
+}
+
+/* Home Section */
+.home .content {
+    text-align: center;
+}
+
+.home h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+button, .work-btn {
+    padding: 12px 25px;
+    background-color: #fff; /* White background */
+    color: #000; /* Black text */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover, .work-btn:hover {
+    background-color: #ddd; /* Light gray on hover */
+    transform: scale(1.05);
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+form input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Services Section */
+.service-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-item {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1 1 200px;
+    transition: transform 0.3s;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Skills Section */
+.skills ul {
+    list-style: none;
+}
+
+.skills li {
+    background-color: #111;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ddd;
+}
+
+/* Send Message Button Only */
+.contact button[type="submit"] {
+    padding: 12px 25px;
+    background-color: #fff; /* White button */
+    color: #000; /* Black text */
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.contact button[type="submit"]:hover {
+    background-color: #ddd; /* Light gray on hover */
+    transform: scale(1.05);
+}
